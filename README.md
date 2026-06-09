@@ -23,7 +23,7 @@ That means building the machinery around the tools: scoped workflows, reusable p
 - [skills](https://github.com/scottwater/skills) - reusable Codex/agent skills for review, writing, image generation, Rails, and workflow automation.
 - [stooges](https://github.com/scottwater/stooges) - copy-on-write Git workspaces for agents, hotfixes, PRs, and parallel branches.
 - [pi-workflows](https://github.com/scottwater/pi-workflows) - named slash-command workflows for launching Pi subagents.
-- [pi-soloterm](https://github.com/scottwater/pi-soloterm) - Pi tools for SoloTerm MCP: agent panes, processes, todos, and scratchpads.
+- [pi-soloterm-tools](https://github.com/scottwater/pi-soloterm-tools) - Pi tools for SoloTerm MCP: agent panes, processes, todos, and scratchpads.
 - [solopowers](https://github.com/scottwater/solopowers) - Superpowers-style workflows adapted for SoloTerm.
 - [parallel_specs](https://github.com/scottwater/parallel_specs) - an RSpec runner with a live local dashboard and balanced parallel splits.
 - [local_ci_plus](https://github.com/scottwater/local_ci_plus) - a Rails gem for faster local CI loops with parallel steps, fail-fast, and resume support.
