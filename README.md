@@ -27,6 +27,7 @@ That means building the machinery around the tools: scoped workflows, reusable p
 - [solopowers](https://github.com/scottwater/solopowers) - Superpowers-style workflows adapted for SoloTerm.
 - [parallel_specs](https://github.com/scottwater/parallel_specs) - an RSpec runner with a live local dashboard and balanced parallel splits.
 - [local_ci_plus](https://github.com/scottwater/local_ci_plus) - a Rails gem for faster local CI loops with parallel steps, fail-fast, and resume support.
+- [lewp](https://github.com/scottwater/lewp) - a macOS-first local domain router/proxy for parallel local development.
 
 More projects: [scottw.com/projects](https://scottw.com/projects/)
 
